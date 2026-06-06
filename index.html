@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>☕ My Coffee Shop</h1>
+
+    <div class="container">
+
+        <div class="card" onclick="showPrice('Espresso','₹120')">
+            <img src="images/espresso.jpg">
+            <h2>Espresso</h2>
+        </div>
+
+        <div class="card" onclick="showPrice('Latte','₹180')">
+            <img src="images/latte.jpg">
+            <h2>Latte</h2>
+        </div>
+
+        <div class="card" onclick="showPrice('Cappuccino','₹200')">
+            <img src="images/cappuccino.jpg">
+            <h2>Cappuccino</h2>
+        </div>
+
+    </div>
+
+    <div id="details">
+        <h2>Select a Coffee</h2>
+        <p>Price will appear here.</p>
+    </div>
+
+    <script>
+        function showPrice(name, price) {
+            document.getElementById("details").innerHTML =
+                "<h2>" + name + "</h2>" +
+                "<p>Price : " + price + "</p>" +
+                "<button>Order Now</button>";
+        }
+    </script>
+
+</body>
+
+</html>
